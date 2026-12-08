@@ -17,7 +17,7 @@
   var MAP_CSV_NAME    = "_barcode_map.csv";
   var GAP_MM_LEFT     = 3.00; // legacy
   var OFFSET_MM_RIGHT = 200 ;
-  var COPY_STEP_MM    = 310 .00;
+  var COPY_STEP_MM    = 310;
 
   // === ПРОВЕРКА ВЫДЕЛЕНИЯ ===
   if (!doc.selection || doc.selection.length === 0) {
